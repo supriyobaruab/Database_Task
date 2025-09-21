@@ -1,0 +1,18 @@
+-- 1.Display all the managers & clerks who work in Accounts and Marketing departments.
+-- 2. Display all the salesmen who are not located at DALLAS.
+-- 3. Select department name & location of all the employees working for CLARK.
+-- 4. Select all the departmental information for all the managers
+-- 5.Select all the employees who work in DALLAS.
+-- 6.Delete the records from the DEPT table that don’t have matching records in EMP
+-- 7.Display all the departmental information for all the existing employees and if a departmenthas
+-- no employees display it as “No employees”.
+-- 8.Get all the matching & non-matching records from both the tables.
+-- 9.Get only the non-matching records from DEPT table (matching records shouldn’t be selected).
+-- 10. Select all the employees name along with their manager names, and if an employee does
+-- not have a manager, display him as “CEO”.
+-- 11. Get all the employees who work in the same departments as of SCOTT
+-- 12. Display all the employees who have joined before their managers.
+-- 13. List all the employees who are earning more than their managers.
+-- 14. Fetch all the employees who are earning same salaries.
+-- 15. Select all the employees who are earning same as SMITH.Display employee name , his date
+-- of joining, his manager name & his manager's date of joining.
